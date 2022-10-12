@@ -38,6 +38,8 @@ Als laatste heb ik een `@media` geschreven zodat de pagina op mobiele versie ook
 
 Voor nu blijft de site op mijn GitHub omgeving staan. Mocht de opdrachtgever mijn site echt willen gebruiken, moet dat geïntegreerd worden op hun eigen pagina. Dan zullen er ook een aantal onderdelen aangepast moeten worden, zoals de navigatie (het is nu gemaakt als losse website).
 
+Ik heb issues gemaakt voor dingen waar ik nog aan kan werken later. Voorbeelden hiervan zijn een live kaart, het hamburgermenu en verduidelijking van de pagina.
+
 # Testen
 
 Tijdens het testen ben ik er achter gekomen dat mijn site redelijk responsive is. Tot 750px gaat alles goed. Daarna is de pagina eigenlijk te breed voor het scherm. Hiervoor ga ik een mediaquery schrijven. Dit is uiteindelijk gelukt en de website werkt goed.
