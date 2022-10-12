@@ -30,10 +30,12 @@ De steden heb ik opgedeeld in `article` delen. Ik heb met `:even` en `:odd` de k
 
 Voor de `footer` heb ik het design van hun eigen website aangehouden. Zelf heb ik nog knoppen toegevoegd die verwijzen naar hun eigen site en het contactformulier. Ik heb hierin gewerkt met `grid`. Op deze manier kon ik het zinnetje helemaal onderaan in het midden positioneren.
 
+Als laatste heb ik een `@media` geschreven zodat de pagina op mobiele versie ook goed werkte. De navigatiebalk is vervangen door een hamburgermenu. Voor nu werkt deze nog niet, omdat ik te weinig kennis van JavaScript daarvoor heb. Ook staat alle informatie per stad nu onder elkaar in plaats van naast elkaar.
+
 # Integreren
 
 Voor nu blijft de site op mijn GitHub omgeving staan. Mocht de opdrachtgever mijn site echt willen gebruiken, moet dat geïntegreerd worden op hun eigen pagina. Dan zullen er ook een aantal onderdelen aangepast moeten worden, zoals de navigatie (het is nu gemaakt als losse website).
 
 # Testen
 
-Tijdens het testen ben ik er achter gekomen dat mijn site redelijk responsive is. Tot 750px gaat alles goed. Daarna is de pagina eigenlijk te breed voor het scherm. Hiervoor ga ik een mediaquery schrijven.
+Tijdens het testen ben ik er achter gekomen dat mijn site redelijk responsive is. Tot 750px gaat alles goed. Daarna is de pagina eigenlijk te breed voor het scherm. Hiervoor ga ik een mediaquery schrijven. Dit is uiteindelijk gelukt en de website werkt goed.
