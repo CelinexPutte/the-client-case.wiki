@@ -6,9 +6,11 @@ Vervolgens heb ik naar hun website gekeken. Ik heb mij vooral gefocust op de lay
 # Ontwerpen
 Ik ben begonnen met verschillende ideeën uit te werken:
 
-![Schets 1 en 2](https://user-images.githubusercontent.com/112859814/193220899-55a90875-a358-47f4-87e5-c4b60d109360.jpg)
-![Schets 3, 4 en 5](https://user-images.githubusercontent.com/112859814/193220904-29f98c24-d9ac-4a7c-a35e-0867ae387556.jpg)
-![Schets 6 en 7](https://user-images.githubusercontent.com/112859814/193220908-1a0c5a30-4492-4ba6-92b7-9d188a55673e.jpg)
+<img src="https://user-images.githubusercontent.com/112859814/193220899-55a90875-a358-47f4-87e5-c4b60d109360.jpg" alt="Schets 1 en 2" width=25% />
+
+<img src="https://user-images.githubusercontent.com/112859814/193220904-29f98c24-d9ac-4a7c-a35e-0867ae387556.jpg" alt="Schets 3, 4 en 5" width=25% />
+
+<img src="https://user-images.githubusercontent.com/112859814/193220908-1a0c5a30-4492-4ba6-92b7-9d188a55673e.jpg" alt="Schets 6 en 7" width=25% />
 
 Dit zijn de definitieve schetsen geworden:
 
